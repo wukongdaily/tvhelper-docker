@@ -1,5 +1,7 @@
 # 新增🆕 网页版盒子助手↓ 
 https://github.com/wukongdaily/boxadb
+# 新版docker部署 建议用新版盒子助手带界面
+https://hub.docker.com/r/wukongdaily/boxadb
 
 # 盒子助手Docker命令行版 V1.1.5
 ![拉取次数](https://img.shields.io/badge/Docker%20拉取次数-10万+-FF9900?&logo=docker&logoColor=blue&labelColor=000000&style=for-the-badge)
